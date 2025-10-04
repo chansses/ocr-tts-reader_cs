@@ -1,0 +1,14 @@
+# OCR-TTS 시스템 핵심 패키지
+opencv-python==4.12.0.88
+pytesseract==0.3.13
+pillow==11.3.0
+numpy==2.2.6
+matplotlib==3.10.6
+
+# TTS 관련 패키지
+gtts==2.5.4
+pyttsx3==2.99
+
+# 기타 유틸리티
+requests==2.32.5
+click==8.1.8

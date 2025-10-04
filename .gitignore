@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+colab_env/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Output files
+*.mp3
+*.wav
+*_processed.jpg
+*_optimized.jpg
+*_tts.mp3
+tts_output_*.mp3
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Conda
+.conda/
+
+# Test images (keep only sample ones)
+bus_wait.jpg
+bus222.jpg
+test_image.jpg
+menu.jpg
+menu2.png
+*.avif
+
+# Korean OCR training data (too large for git)
+kor.traineddata
+
+# Screenshots and temporary images
+스크린샷*.png
+*.png
+*.jpg
+*.jpeg
+!bus_wait.jpg
+!bus222.jpg
+!test_image.jpg
+!menu.jpg
+!menu2.png

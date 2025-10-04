@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "OCR-TTS GUI",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_gui.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/colab_env/bin/python"
+        },
+        {
+            "name": "OCR-TTS Simple",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_simple.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/colab_env/bin/python"
+        },
+        {
+            "name": "OCR-TTS GUI Direct",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/ocr_tts_gui.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/colab_env/bin/python"
+        }
+    ]
+}
